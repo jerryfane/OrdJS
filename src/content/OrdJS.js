@@ -1,6 +1,6 @@
 /**
  * OrdJS Library
- * Version: 0.1.3-beta
+ * Version: 0.1.3
  * Author: Jerry the Martian
  *
  * Description:

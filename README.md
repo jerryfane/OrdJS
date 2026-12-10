@@ -17,7 +17,8 @@ Below is the version history of the OrdJS library, including the inscription IDs
 |---------|----------------------------------------------------------------------|----------------------|
 | 0.1.0   | `3280180e7872eaef3cae589f3122f2f9527d3c1c30445cb13fc6eef03435aa66i0` | Initial beta release |
 | 0.1.1   | `f35346db0fc826e3270b984c8cc219114e24321916ae19eb75ee22c7e55c6a1ei0` | Decode CBOR |
-| 0.1.2   | `4123e324aa3508ae7021a43a1dfc2d9d83fc35029d092877c57234f729068526i0` | Fix getInscriptionId | 
+| 0.1.2   | `4123e324aa3508ae7021a43a1dfc2d9d83fc35029d092877c57234f729068526i0` | Fix getInscriptionId |
+| 0.1.3   | `2340b52183f132a8005e21b0a96499304cbe38f4232ea8e4710d475d73dfbf55i0` | Recursive wrappers, lazy CBOR, Brotli-compressed (`sha256: 3a2bd3f3…88f7`) |
 
 ## Usage
 
@@ -53,7 +54,7 @@ async function main() {
 
 This example outlines the basic structure for utilizing OrdJS within an asynchronous function, allowing for the execution of various methods provided by the library.
 
-## Behavior notes (0.1.3-beta, not yet inscribed)
+## Behavior notes (0.1.3)
 
 - `getSatInscriptions(sat, page, index)` treats only `''`, `null`, `undefined` and
   `NaN` as absent, so `index` `0` selects `/r/sat/<sat>/at/0` and `page` `0` lists the
@@ -77,7 +78,7 @@ This example outlines the basic structure for utilizing OrdJS within an asynchro
 - The pinned CBOR decoder still loses precision on 64-bit integers and collapses
   distinct map keys. Fixing that needs a separate audited decoder inscription.
 
-## Endpoint coverage (0.1.3-beta)
+## Endpoint coverage (0.1.3)
 
 Every route below was checked against mainnet `ordinals.com` before being wrapped.
 
