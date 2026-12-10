@@ -1,6 +1,6 @@
 {
   "name": "ordjs",
-  "version": "0.1.3-beta",
+  "version": "0.1.3",
   "private": true,
   "description": "Development tooling for the OrdJS inscription. Nothing here is inscribed: the released artifact is a minified src/content/OrdJS.js.",
   "license": "MIT",
